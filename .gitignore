@@ -1,0 +1,11 @@
+.venv/
+.env
+*.env
+*.key
+.streamlit/secrets.toml
+data/
+sample.jpg
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
